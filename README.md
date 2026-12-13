@@ -2,8 +2,6 @@
 
 Founder of [ThetaPollinator Research](https://github.com/ThetaPollinator). I build infrastructure where decentralized compute, real assets and AI agents meet, and I publish the work with its numbers attached.
 
-Background: U.S. Navy Special Operations, then commercial real estate underwriting and development. MBA, MSRE candidate at the University of San Diego. I spent years pricing contracts where a wrong number costs real money. Software gets the same treatment: find the source, label the estimate, keep the evidence.
-
 ## What I work on
 
 ### Theta EdgeCloud
