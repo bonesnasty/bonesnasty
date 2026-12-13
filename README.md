@@ -8,7 +8,7 @@ Background: U.S. Navy Special Operations, then commercial real estate underwriti
 
 ### Theta EdgeCloud
 
-Theta EdgeCloud sells GPU time from a mix of datacenter cards and community machines. Renting a card is easy. Knowing which open model fits which card, at what price, and whether the job should run at all is the actual problem.
+Theta EdgeCloud sells GPU time from a mix of datacenter cards and community machines. Renting a card is easy. Choosing which open model fits which card, at what price, and whether the job should run at all is the work.
 
 - [tec-launchpad](https://github.com/ThetaPollinator/tec-launchpad): a Hermes plugin and skill that keeps a live-sized catalog of open models, matches each one to available community GPUs, composes pipelines, and deploys with a price ceiling and a TTL.
 - [hermes-theta-edge-node](https://github.com/bonesnasty/hermes-theta-edge-node): Hermes tooling for reading Theta EdgeCloud GPU nodes and billing inside an agent session.
